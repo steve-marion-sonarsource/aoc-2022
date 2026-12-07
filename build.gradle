@@ -1,8 +1,8 @@
 plugins {
 	id 'java'
-	id 'org.springframework.boot' version '3.0.0'
-	id 'io.spring.dependency-management' version '1.1.0'
-	id "org.sonarqube" version "7.2.3.7755"
+	id 'org.springframework.boot' version '4.2.0'
+	id 'io.spring.dependency-management' version '1.1.7'
+	id "org.sonarqube" version "7.6.0.18749"
 }
 
 group = 'fr.sma.aoc'
@@ -17,7 +17,7 @@ dependencies {
 	implementation 'com.google.guava:guava:31.1-jre'
 	implementation 'one.util:streamex:0.8.1'
 	testImplementation 'org.springframework.boot:spring-boot-starter-test'
-	testImplementation 'org.junit.jupiter:junit-jupiter-params:5.8.1'
+	testImplementation 'org.junit.jupiter:junit-jupiter-params'
 }
 
 tasks.named('test') {
